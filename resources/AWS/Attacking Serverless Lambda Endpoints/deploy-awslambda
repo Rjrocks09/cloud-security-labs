@@ -1,0 +1,11 @@
+#!/bin/bash
+#### Description: Deploys vulnerable lambda and returns API endpoint
+
+if [ "$EUID" -eq 0 ]
+  then echo "Please run as student user!"
+  exit
+fi
+
+cd md5sum
+
+chalice deploy
