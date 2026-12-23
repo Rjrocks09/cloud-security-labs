@@ -10,7 +10,7 @@ provider "google" {
 }
 
 resource "google_sql_database_instance" "public_instance" {
-  name             = "aujas-sql-public-instance-${random_string.random_name.result}"
+  name             = "MazeBank-sql-public-instance-${random_string.random_name.result}"
   database_version = "MYSQL_5_7"
   region           = "asia-east1"
   settings {

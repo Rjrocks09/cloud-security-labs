@@ -59,8 +59,8 @@ In this scenario we are going to see how to find the public bucket using the TBD
 8. Now try to access the bucket by typing the below url in the browser<br>
 `http://<unique-name>-backup.storage.googleapis.com/`<br>
 
-9. For example if the bucket name is aujas-test-123 then the url will be<br>
-`http://aujas-test-123-backup.storage.googleapis.com/`<br>
+9. For example if the bucket name is MazeBank-test-123 then the url will be<br>
+`http://MazeBank-test-123-backup.storage.googleapis.com/`<br>
 Now on acessing the url you will find the sample-data.zip file
 
 10. Let's download the file by typing the below command in the terminal<br>

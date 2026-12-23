@@ -43,12 +43,12 @@ This lab assumes you already have an EC2 instance set up as the attacker machine
 Run the following AWS CLI command on the attacker machine to list all publicly accessible EBS snapshots in the `ap-south-1` region:
 
 ```bash
-aws ec2 describe-snapshots --region ap-south-1 --filters "Name=description,Values=*aujas*"
+aws ec2 describe-snapshots --region ap-south-1 --filters "Name=description,Values=*MazeBank*"
 ```
 
 #### Step 2: Note the Snapshot ID
 
-This command will list public snapshots. Identify the snapshot containing sensitive data (in this case, identified by the "aujas" pattern) and note its ID.
+This command will list public snapshots. Identify the snapshot containing sensitive data (in this case, identified by the "MazeBank" pattern) and note its ID.
 
 ```bash
 <snapshot-id>

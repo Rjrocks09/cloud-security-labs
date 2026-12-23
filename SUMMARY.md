@@ -21,4 +21,4 @@
 - [Resources](resources/README.md)
 
 ## Presentation
-- [Aujas-NuSummit Cloud Security Training (Draft)](../Aujas-NuSummit%20Cloud%20security%20training%20-%20draft.pptx)
+- [MazeBank-NuSummit Cloud Security Training (Draft)](../MazeBank-NuSummit%20Cloud%20security%20training%20-%20draft.pptx)

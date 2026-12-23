@@ -1,10 +1,10 @@
-# Aujas Cloud Security Training
+# Begginers Cloud Security Training
 
 **Objective:** This training covers various cloud security topics across AWS, Google Cloud, and Azure. The hands-on labs focus on identifying and exploiting vulnerabilities, with a strong emphasis on understanding potential risks and implementing best practices.
 
 ## Training Content
 
-This repository contains the materials for the Aujas Cloud Security Training.
+This repository contains the materials for the Cloud Security Training.
 
 ### AWS
 
@@ -66,7 +66,7 @@ This repository contains the materials for the Aujas Cloud Security Training.
 * **Python Files (`.py`):** Contains code for Lambda function exploitation.
 * **Images:** Contains supporting images for documentation.
 * **Sample Data:** Contains sample data for Google Cloud Storage labs.
-* **Presentation:** `Aujas-NuSummit Cloud security training - draft.pptx` contains the training presentation.
+* **Presentation:** `Cloud security training.pptx` contains the training presentation.
 
 ## Prerequisites
 
@@ -101,5 +101,5 @@ To fully participate in this cloud security training, you will need the followin
 For questions or support, please contact:
 
 * [Rohit Jadav]
-* [rohit.jadav@aujas.com]
+* [rohitjadav@gmail.com]
 
